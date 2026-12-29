@@ -1,0 +1,924 @@
+{
+  "themes": [
+    {
+      "id": "blending",
+      "name": "Blending and separation",
+      "description": "Sounds joining into a whole, remaining distinct, or resisting combination.",
+      "guidance": "Do not assume that every simultaneous combination implies blending."
+    },
+    {
+      "id": "pleasure",
+      "name": "Pleasure and displeasure",
+      "description": "Sweetness, charm, beauty, harshness, offense, and delight.",
+      "guidance": "Sensory or aesthetic judgment does not automatically imply a moral judgment."
+    },
+    {
+      "id": "nature",
+      "name": "Nature and natural order",
+      "description": "Claims that musical relationships or responses are natural or inherent.",
+      "guidance": "Use for claims about nature; add Acoustics and physiology only when a mechanism is described."
+    },
+    {
+      "id": "number",
+      "name": "Number and proportion",
+      "description": "Numerical relationships used to explain or classify consonance and dissonance.",
+      "guidance": "Lists of intervals alone do not establish this theme."
+    },
+    {
+      "id": "acoustics",
+      "name": "Acoustics and physiology",
+      "description": "Resonance, beats, partials, and bodily mechanisms of hearing.",
+      "guidance": "Distinguish mechanisms from general claims that something is natural."
+    },
+    {
+      "id": "perception",
+      "name": "Perception and understanding",
+      "description": "How listeners hear, comprehend, or distinguish musical relationships.",
+      "guidance": "A reference to the ear alone is insufficient; look for an account of perception or comprehension."
+    },
+    {
+      "id": "rules",
+      "name": "Rules and musical context",
+      "description": "Preparation, resolution, placement, and relationships to surrounding harmony.",
+      "guidance": "Includes harmonic function and classification by context, as well as explicit prescriptions."
+    },
+    {
+      "id": "expression",
+      "name": "Expression and text",
+      "description": "Dissonance serving words, expressive purposes, or compositional effects.",
+      "guidance": "Pleasure or beauty alone does not establish an expressive purpose."
+    },
+    {
+      "id": "morality",
+      "name": "Morality and symbolism",
+      "description": "Ethical, religious, or symbolic associations, including challenges to those associations.",
+      "guidance": "Record whether an association is endorsed, reported, or challenged. Do not infer evil from darkness alone."
+    },
+    {
+      "id": "change",
+      "name": "Convention and change",
+      "description": "Challenges to established practice, changing acceptance, and emancipation.",
+      "guidance": "Record the author’s position; mentioning an older rule does not necessarily endorse it."
+    }
+  ],
+  "records": [
+    {
+      "row": 6,
+      "author": "Cleonides",
+      "quote": "\"…symphony (consonance) is a blending of two notes, a higher and a lower; diaphony (dissonance), on the contrary, is a refusal to two notes to combine, with the result that they do not blend but grate harshly on the ear.\"",
+      "date": "1st century",
+      "work": "Harmonic Introduction",
+      "citation": "Oliver Strunk, Source Readings in Music History, (New York: Norton, 1950), p. 38.",
+      "id": "DEF-005",
+      "sortYear": 1,
+      "themes": [
+        "blending",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "refusal to two notes to combine"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "grate harshly on the ear"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 7,
+      "author": "Theon of Smyrna",
+      "quote": "\"…individual tones form a consonance with each other when a sound which is produced by a string of an instrument causes the other strings to resonate by means of a certain affinity, a kind of sympathy; and also, when two sounds being produced at the same time result in a mixed sound which has a sweetness and a quite particular charm.\"",
+      "date": "2nd century",
+      "work": "Mathematics Useful for Understanding Plato",
+      "citation": "Theon of Smyrna, Mathematics Useful for Understanding Plato, translated by Robert and Deborah Lawlor (San Diegro: Wizards Bookshelf, 1979), p. 62.",
+      "id": "DEF-006",
+      "sortYear": 101,
+      "themes": [
+        "acoustics",
+        "blending",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "acoustics",
+          "phrase": "causes the other strings to resonate"
+        },
+        {
+          "theme": "blending",
+          "phrase": "a mixed sound"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "sweetness and a quite particular charm"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 8,
+      "author": "Gaudentius",
+      "quote": "Consonant tones, when they are produced simultaneusly, either by striking or blowing on an instrument, always result in the same musical sound, whether the motion is from the low tones to the high, or the high tones to the low.. .Dissonant tones, when they are produced simultaneously...never seem to be the same in any part of the musical sound.. .[and] do not show any evidence of blending with each other... There are six consonances in the perfect system [the fourth, fifth, octave, eleventh, twelfth, and double octave].\"",
+      "date": "2nd century",
+      "work": "Introduction to Harmonics",
+      "citation": "Ruth Halle Rowen, Music Through Sources and Documents, (Englewood Cliffs, N.J.: Prentice-Hall, 1979), pp. 24–25.",
+      "id": "DEF-007",
+      "sortYear": 101,
+      "themes": [
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "do not show any evidence of blending"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 33,
+      "author": "Ptolemy",
+      "quote": "\"Those pitches are called consonant that make intermingled and pleasant sounds when joined together, while those are dissonant which do not.\"",
+      "date": "2nd century",
+      "work": "Harmonics",
+      "citation": "Boethius, Fundamentals of Music, translated by Calvin M. Bower (New Haven, Yale University Press, 1989), p. 167.",
+      "id": "DEF-032",
+      "sortYear": 101,
+      "themes": [
+        "blending",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "intermingled"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "pleasant sounds"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 32,
+      "author": "Boethius",
+      "quote": "\"When two strings, one of which is lower, are stretched and struck at the same time, and they produce, so to speak, an intermingled and sweet sound, and the two pitches coalesce into one as if linked together, then that which is called 'consonance' occurs. When, on the other hand, they are struck at the same time and each desires to go its own way, and they do not bring together a sweet sound in the ear, a single sound composed of two, then this is what is called 'dissonance.'\"",
+      "date": "6th century",
+      "work": "De institutione musica",
+      "citation": "Boethius, Fundamentals of Music, translated by Calvin M. Bower (New Haven, Yale University Press, 1989), p. 47.",
+      "id": "DEF-031",
+      "sortYear": 501,
+      "themes": [
+        "blending",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "each desires to go its own way"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "intermingled and sweet sound"
+        }
+      ],
+      "notes": "Personifies pitches as going their own ways. No moral interpretation is assigned.",
+      "status": "Proposed"
+    },
+    {
+      "row": 9,
+      "author": "Hucbald",
+      "quote": "\"'Consonance' is the calculated and concordant blending of two sounds, which will come about only when two simultaneous sounds from different sources combine into a single musical whole, as happens when a man's and a boy's voices sound at once, and indeed in what is usually called \"making organum\". . .There are six of these \"consonances\" three simple and three composite ... diapason, diapente, diatessaron, diapason-plus-diapente, diapason-plus-diatessaron, and double diapason.\"",
+      "date": "c.880",
+      "work": "Musica",
+      "citation": "Warren Babb, translator, Hucbald, Guido and John on Music, edited, with an introduction by Claude V. Palisca (New Haven: Yale University Press, 1978), p. 19.",
+      "id": "DEF-008",
+      "sortYear": 880,
+      "themes": [
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "combine into a single musical whole"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 10,
+      "author": "Anonymous",
+      "quote": "\"Not all tones blend together equally well, nor do they always render harmonious effects in song in every kind of combination. Just as letters brought together at random often do not produce either connected words or syllables, so in music only certain fixed intervals may constitute syrnphoniae. A symphonia is a pleasant concord of dissimilar tones joined to one another... There are three simple or prime syrnphoniae, from which the rest are compounded. Of these one is called a fourth, another, a fifth, and the next, an octave.",
+      "date": "c.895",
+      "work": "Musica Enchiriadis",
+      "citation": "Ruth Halle Rowen, Music Through Sources and Documents, (Englewood Cliffs, N.J.: Prentice-Hall, 1979), p. 75.",
+      "id": "DEF-009",
+      "sortYear": 895,
+      "themes": [
+        "blending",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "Not all tones blend together equally well"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "a pleasant concord"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 11,
+      "author": "Anonymous",
+      "quote": "\"(Disciple): What is a symphony (consonance)? (Master): A sweet blending of certain sounds, three of which are simple--diapason, diapente, and diatessaron--and three composite--double diapason, diapason plus diapente, and diapason plus diatessaraon.\"",
+      "date": "c.900",
+      "work": "Scholia enchiriadis",
+      "citation": "Oliver Strunk, Source Readings in Music History, (New York: Norton, 1950), p. 126.",
+      "id": "DEF-010",
+      "sortYear": 900,
+      "themes": [
+        "blending",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "blending of certain sounds"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "A sweet blending"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 12,
+      "author": "Guido d'Arezzo",
+      "quote": "\"You should remember that these three intervals [the octave, fifth, and fourth] are called \"symphonies,\" (consonances), that is, smooth unions of notes, because in the diapason the different notes sound as one and because the diapente and the diatessaron are the basis of diaphony, that is, organum, and produce notes similar in every case...\"",
+      "date": "c.1026–1028",
+      "work": "Micrologus",
+      "citation": "Warren Babb, translator, Hucbald, Guido and John on Music, edited, with an introduction by Claude V. Palisca (New Haven: Yale University Press, 1978), p. 63.",
+      "id": "DEF-011",
+      "sortYear": 1026,
+      "themes": [
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "the different notes sound as one"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 13,
+      "author": "Johannes de Garlandia",
+      "quote": "\"Concord is when two sounds are joined at the same time so that one can be heard as compatible with the other.\"",
+      "date": "c.1250",
+      "work": "De mensurabili musice",
+      "citation": "Johannes de Garlandia, Concerning Measured Music, translated by Stanley H. Birnbaum (Colorado Springs: Colorado College Music Press, 1978), pp. 15-16.",
+      "id": "DEF-012",
+      "sortYear": 1250,
+      "themes": [
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "compatible with the other"
+        }
+      ],
+      "notes": "Compatibility is provisionally grouped with blending; faculty may prefer to distinguish these ideas.",
+      "status": "Proposed"
+    },
+    {
+      "row": 14,
+      "author": "Johannes de Garlandia",
+      "quote": "\"When two sounds are joined at the same time so that one sound cannot be heard as compatible with the other, it is called discord.\"",
+      "date": "c.1250",
+      "work": "De mensurabili musice",
+      "citation": "Johannes de Garlandia, Concerning Measured Music, translated by Stanley H. Birnbaum (Colorado Springs: Colorado College Music Press, 1978), pp. 17-18.",
+      "id": "DEF-013",
+      "sortYear": 1250,
+      "themes": [
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "blending",
+          "phrase": "cannot be heard as compatible"
+        }
+      ],
+      "notes": "Compatibility is provisionally grouped with blending; faculty may prefer to distinguish these ideas.",
+      "status": "Proposed"
+    },
+    {
+      "row": 15,
+      "author": "Tinctoris",
+      "quote": "\"Consonance is a blending of different pitches which strikes pleasantly on the ear. Dissonance is a combination of different sounds by which nature is displeasing to the ears.\"",
+      "date": "1475",
+      "work": "Dictionary of Musical Terms",
+      "citation": "Johannes Tinctoris, Dictionary of Musical Terms, translated by Carl Parrish (London: The Free Press of Glencoe, Collier-Macmillian, 1963), pp. 15 and 25.",
+      "id": "DEF-014",
+      "sortYear": 1475,
+      "themes": [
+        "pleasure",
+        "nature",
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "strikes pleasantly on the ear"
+        },
+        {
+          "theme": "nature",
+          "phrase": "by which nature is displeasing"
+        },
+        {
+          "theme": "blending",
+          "phrase": "a blending of different pitches"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 16,
+      "author": "Tinctoris",
+      "quote": "\"Consonance is the mixture of two pitches, sounding sweetly to our ears by its natural virtue. Dissonance is a mixture of two pitches naturally offending the ears.\"",
+      "date": "1477",
+      "work": "The Art of Counterpoint",
+      "citation": "Johannes Tinctoris, The Art of Counterpoint, translated by Albert Seay (Stuttgart: American Institute of Musicology, 1961, pp. 17 and 85.",
+      "id": "DEF-015",
+      "sortYear": 1477,
+      "themes": [
+        "pleasure",
+        "nature"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "naturally offending the ears"
+        },
+        {
+          "theme": "nature",
+          "phrase": "by its natural virtue"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 17,
+      "author": "Gioseffo Zarlino",
+      "quote": "\"...intervals that are dissonant produce a sound that is disagreeable to the ear and render a composition harsh and without any sweetness. Yet it is impossible to move from one consonance to another...without the means and aid of these intervals…\" ",
+      "date": "1558",
+      "work": "The Art of Counterpoint",
+      "citation": "Gioseffo Zarlino, The Art of Counterpoint, tranlsated by Guy A. Marco and Claude V. Palisca (New Haven and London: Yale University Press, 1968), p. 34.",
+      "id": "DEF-016",
+      "sortYear": 1558,
+      "themes": [
+        "pleasure",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "harsh and without any sweetness"
+        },
+        {
+          "theme": "rules",
+          "phrase": "impossible to move from one consonance to another"
+        }
+      ],
+      "notes": "Describes displeasure alongside the practical necessity of dissonant intervals.",
+      "status": "Proposed"
+    },
+    {
+      "row": 18,
+      "author": "Gioseffo Zarlino",
+      "quote": "\"...every composition, counterpoint, or harmony is composed principally of consonances. Nevertheless, for greater beauty and charm dissonances are used, incidentally and secondarily. Although these dissonances are not pleasing in isolation, when they are properly placed according to the precepts to be given, the ear not only endures them but derives great pleasure and delight from them...\"",
+      "date": "1558",
+      "work": "The Art of Counterpoint",
+      "citation": "Gioseffo Zarlino, The Art of Counterpoint, tranlsated by Guy A. Marco and Claude V. Palisca (New Haven and London: Yale University Press, 1968), p. 53.",
+      "id": "DEF-017",
+      "sortYear": 1558,
+      "themes": [
+        "pleasure",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "great pleasure and delight"
+        },
+        {
+          "theme": "rules",
+          "phrase": "properly placed according to the precepts"
+        }
+      ],
+      "notes": "Distinguishes displeasure in isolation from pleasure in musical context.",
+      "status": "Proposed"
+    },
+    {
+      "row": 19,
+      "author": "Thomas Morley",
+      "quote": "\"Philomathes: What is a concord? Master: It is a mixed sound compact of diverse voices, entering with delight in the ear… Philomathes: What is a discord? Master: It is a mixed sound compact of diverse sounds naturally offending the ear and therefore commonly excluded from music...\"",
+      "date": "1597",
+      "work": "A Plain and Easy Introduction to Practical Music",
+      "citation": "Thomas Morley, A Plain and Easy Introduction to Practical Music, edited by Alec Harman (New York: Norton, 1952), pp. 205-206.",
+      "id": "DEF-018",
+      "sortYear": 1597,
+      "themes": [
+        "pleasure",
+        "nature",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "naturally offending the ear"
+        },
+        {
+          "theme": "nature",
+          "phrase": "naturally offending"
+        },
+        {
+          "theme": "rules",
+          "phrase": "commonly excluded from music"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 34,
+      "author": "Giovanni Artusi",
+      "quote": "\"I do not deny that dissonances are adopted accidentally by composers in the cantilenas, but I correctly say that inasmuch as they are contrary by nature to consonance, they are not able in any manner to be proper [to harmony] in the same manner, nor should they be used in the same manner. Consonances are used liberally in harmonies by leap or step without any respect, but for dissonances, it is necessary to have other considerations because they are of another nature.\"",
+      "date": "1600",
+      "work": " L'Artusi overo delle imperfettioni delle moderna musica",
+      "citation": "Malcolm Litchfield, \"L'Artusi overo delle imperfettioni delle moderna musica (1600): A Translation and Commentary\" (MA Thesis, Brigham Young University, 1987), p. 305.",
+      "id": "DEF-033",
+      "sortYear": 1600,
+      "themes": [
+        "nature",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "nature",
+          "phrase": "contrary by nature to consonance"
+        },
+        {
+          "theme": "rules",
+          "phrase": "nor should they be used in the same manner"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 22,
+      "author": "Claudio Monteverdi",
+      "quote": "\"Some, not suspecting that there is any practice other than that taught by Zarlino, will wonder at this, but let them be assured that, with regard to the consonances and dissonances, there is still another way of considering them, different from the established way...\"",
+      "date": "1605",
+      "work": "Fifth Book of Madrigals",
+      "citation": "Oliver Strunk, Source Readings in Music History, (New York: Norton, 1950), p. 409-410.",
+      "id": "DEF-021",
+      "sortYear": 1605,
+      "themes": [
+        "change"
+      ],
+      "evidence": [
+        {
+          "theme": "change",
+          "phrase": "different from the established way"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 29,
+      "author": "Burmeister",
+      "quote": "“A dissonance (which is also called a discord or diaphony) is that which strikes the ear as a harsh and unpleasant clash of two mingled pitches.”  ",
+      "date": "1606",
+      "work": "Musical Poetics",
+      "citation": "55",
+      "id": "DEF-028",
+      "sortYear": 1606,
+      "themes": [
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "harsh and unpleasant clash"
+        }
+      ],
+      "notes": "The supplied citation contains only the page number 55; full publication details remain to be added.",
+      "status": "Proposed"
+    },
+    {
+      "row": 23,
+      "author": "Giulio Cesare Monteverdi",
+      "quote": "\"...with regard to the consonances and dissonances, that is, with regard to the manner of employing the consonances and dissonances... [and]...By the established way of considering the consonances and dissonances, which turns on the manner of their employment, my brother understands those rules of the Reverend Zarlino that are to be found in the third book of his Institutions and that tend to show the practical perfection of the harmony, not of the melody...[Zarlino's] precepts and laws...are seen to have no regard for the words, for they show the harmony to be the mistress and not the servant. For this reason my brother will prove to the opponent [Artusi] and his followers that, when the harmony is the servant of the words, the manner of employing the consonances and dissonances is not determined in the established way, for the one harmony differs from the other in this respect.\"",
+      "date": "1607",
+      "work": "Declaration to the Introduction of Claudio Monteverdi's Fifth Book of Madrigals",
+      "citation": "Oliver Strunk, Source Readings in Music History, (New York: Norton, 1950), p. 409-410.",
+      "id": "DEF-022",
+      "sortYear": 1607,
+      "themes": [
+        "expression",
+        "rules",
+        "change"
+      ],
+      "evidence": [
+        {
+          "theme": "expression",
+          "phrase": "harmony is the servant of the words"
+        },
+        {
+          "theme": "rules",
+          "phrase": "manner of employing the consonances and dissonances"
+        },
+        {
+          "theme": "change",
+          "phrase": "not determined in the established way"
+        }
+      ],
+      "notes": "Argues for employing consonance and dissonance in service of words.",
+      "status": "Proposed"
+    },
+    {
+      "row": 21,
+      "author": "Johannes Lippius",
+      "quote": "\"The first three consonances, namely, the octave, fifth, and fourth, are otherwise commonly referred to as perfect con- sonances, because they are contained within that natural series of simple and radical numbers, 1, 2, 3, and 4, known as the Pythagorean quaternary. The remaining four, namely, the ditone, semiditone, major sixth, are considered imperfect, because they lie outside the quaternary but within the senary (the first perfect and earthly number) and the octonary (the first cubic number).\"",
+      "date": "1612",
+      "work": "Synopsis of New Music",
+      "citation": "Johannes Lippius, Synopsis of New Music, translated by Benito V. Rivera (Colorado Springs: Colorado College Music Press, 1977), pg. 36.",
+      "id": "DEF-020",
+      "sortYear": 1612,
+      "themes": [
+        "nature",
+        "number"
+      ],
+      "evidence": [
+        {
+          "theme": "nature",
+          "phrase": "natural series of simple and radical numbers"
+        },
+        {
+          "theme": "number",
+          "phrase": "1, 2, 3, and 4"
+        }
+      ],
+      "notes": "Connects numerical classification with natural order; further symbolic interpretation requires faculty review.",
+      "status": "Proposed"
+    },
+    {
+      "row": 20,
+      "author": "Jean-Philippe Rameau",
+      "quote": "\"Consonance is an interval the union of whose sounds is very pleasing to the ear...Dissonance thus is the name for intervals which, so to speak, offend the ear.\"",
+      "date": "1722",
+      "work": "Treatise on Harmony",
+      "citation": "Jean-Philippe Rameau, Treatise on Harmony, translated by Philip Gossett (New York: Dover, 1971), p. xli and xlii.",
+      "id": "DEF-019",
+      "sortYear": 1722,
+      "themes": [
+        "pleasure",
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "offend the ear"
+        },
+        {
+          "theme": "blending",
+          "phrase": "union of whose sounds"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 24,
+      "author": "Jean-Philippe Rameau",
+      "quote": "\"...a dissonance may reside only in the sound which is compared to the source. This truth becomes even more patent when we consider that the rules about preparing a dissonance by syncopating it and resolving a dissonance by making it descend affect only the upper sound of the seventh, and not the lower sound which is the source...This is proof that the rule concerns only the dissonant sound and not its source...Thus, when the bass is syncopated under the second, the sound in the bass is actually the dissonant sound and must submit to the rule.\"",
+      "date": "1737",
+      "work": "Génération harmonique",
+      "citation": "Deborah Hayes, Rameau's Theory of Harmonic Generation; An Annotated Translation and Commentary, Doct. Diss., Stanford University, 1968, pp. 112-113.",
+      "id": "DEF-023",
+      "sortYear": 1737,
+      "themes": [
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "rules",
+          "phrase": "preparing a dissonance by syncopating it"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 25,
+      "author": "Carl Philipp Emanuel Bach",
+      "quote": "\"The basic characteristics of dissonances are suggested by their name, which expresses the fact that they sound bad. From this it follows that they may be used only under certain conditions. Their natural harshness must be mollified by preparation and resolution; that is, the dissonant tone must be played, previously, as a consonance and it must succeed to a consonance. By itself, a dissonant tone is sufficiently disagreeable; hence it is wrong to double it; moreover, because it must be resolved, doubling would induce forbidden octaves.\"",
+      "date": "1762",
+      "work": "Essay on the True Art of Playing Keyboard Instruments",
+      "citation": "Carl Philipp Emanuel Bach, Essay on the True Art of Playing Keyboard Instruments, translated and edited by William J. Mitchell (New York: Norton, 1949), pp. 191–192.",
+      "id": "DEF-024",
+      "sortYear": 1762,
+      "themes": [
+        "pleasure",
+        "nature",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "sufficiently disagreeable"
+        },
+        {
+          "theme": "nature",
+          "phrase": "Their natural harshness"
+        },
+        {
+          "theme": "rules",
+          "phrase": "mollified by preparation and resolution"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 26,
+      "author": "Jean-Jacques Rousseau",
+      "quote": "\"Every sound which forms with another a disagreeable combination to the ear, or better, every interval which is not consonant is dissonant. Thus, as there are no other consonances than those which form among themselves and with the fundamental the sounds of the perfect chord, it follows that every other interval is a true dissonance...One gives the name of dissonance sometimes to the interval and sometimes to each of the two sounds which form it. But although two sounds dissonate between themselves, the name of dissonance is given more especially to that one of the two which is foreign to the triad.\"",
+      "date": "1768",
+      "work": "Dictionnaire de Musique",
+      "citation": "Jean-Jacques Rousseau, Dictionnaire de Musique (Hildesheim: Georg Olms, 1969), p. 155.",
+      "id": "DEF-025",
+      "sortYear": 1768,
+      "themes": [
+        "pleasure",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "disagreeable combination to the ear"
+        },
+        {
+          "theme": "rules",
+          "phrase": "foreign to the triad"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 27,
+      "author": "Johann Philipp Kirnberger",
+      "quote": "\"All harmony is based on just two fundamental chords...These are: (a) the consonant triad, which is either major, minor, or diminished; and (b) the dissonant essential seventh chord...In the progression from one chord to another, each note that belongs to the above-mentioned chords...can be delayed by a tone that precedes it...This tone becomes dissonant and must resolve shortly thereafter to its essential position. This results in a number of dissonant chords that resolve to the same fundamental chord, in relation to which they are considered suspensions...All dissonances that arise in this manner from suspensions are called nonessential by us to distinguish them from the dissonance of the seventh, which we call essential. The former are most dissonant against the note they displace, and their most perfect resolution occurs over the same bass to the fundamental chord. The essential seventh, on the other hand, is not dissonant because it has taken the place of a consonance; rather it is dissonant because it has been added to consonant intervals, thus disrupting the consonant harmony of the triad, or at least making it very imperfect. Since it does not substitute for another note belonging to that bass note, it cannot resolve over the same fundamental bass, but absolutely requires an entirely different harmony for its resolution. Herein lies the distinction between nonessential and essential dissonance.\"",
+      "date": "1773",
+      "work": "The True Principles for the Practice of Harmony",
+      "citation": "David W. Beach and Jurgen Thym, \"The True Principles for the Practice of Harmony by Johann Philipp Kirnberger: a Translation,\" Journal of Music Theory Volume 23, Number 2 (Fall 1979), pp. 169–171.",
+      "id": "DEF-026",
+      "sortYear": 1773,
+      "themes": [
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "rules",
+          "phrase": "distinction between nonessential and essential dissonance"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 30,
+      "author": "Hermann Helmholtz",
+      "quote": "\"When two musical tones are sounded at the same time, their united sound is generally disturbed by the beats of the upper partials, so that a greater or less part of the whole mass of sound is broken up into pulses of tone, and the joint effect is rough. This relation is called dissonance...But there are certain determinate ratios between pitch numbers, for which this rule suffers an exception, and either no beats at all are formed, or at least only such as have so little intensity that they produce no unpleasant disturbance of the united sound. These exceptional cases are called Consonances.\"",
+      "date": "1862",
+      "work": "",
+      "citation": "Hermann Helmholtz, On the Sensations of Tone as a Physiological Basis for the Theory of Music, translated by Alexander J. Ellis (New York: Dover, 1954), p. 194.",
+      "id": "DEF-029",
+      "sortYear": 1862,
+      "themes": [
+        "acoustics",
+        "number",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "acoustics",
+          "phrase": "beats of the upper partials"
+        },
+        {
+          "theme": "number",
+          "phrase": "determinate ratios between pitch numbers"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "unpleasant disturbance"
+        }
+      ],
+      "notes": "The Treatise field is blank in the supplied spreadsheet; the citation names On the Sensations of Tone.",
+      "status": "Proposed"
+    },
+    {
+      "row": 31,
+      "author": "Hermann Helmholtz",
+      "quote": "\"…it is apparent to the simplest natural observation that the essence of dissonance consists merely in very rapid beats. The nerves of hearing feel these rapid beats as rough and unpleasant, because every intermittent excitement of any nervous apparatus affects us more powerfully than one that lasts unaltered...The individual pulses of tone in a dissonant combination...form a tangled mass of tone, which cannot be analyzed from its constituents. The cuase of the unpleasantness of dissonance we attribute to this roughness and entanglement. The meaning of this distinction may be thus briefly stated: Consonance is a continuous, dissoannce an intermittent sensation of tone. Two consonant tones flow on quietly side by side in an undisturbed stream; dissonant tones cut one another up into separate pulses of tone. This description of the distinction at which we have arrived agress precisely with Euclid's old definition, 'Consonance is the blending of a higher with a lower tone. Dissonance is incapacity to mix, when two tones cannot blend, but appear rough to the ear.'\"",
+      "date": "1862",
+      "work": "",
+      "citation": "Hermann Helmholtz, On the Sensations of Tone as a Physiological Basis for the Theory of Music, translated by Alexander J. Ellis (New York: Dover, 1954), p. 226.",
+      "id": "DEF-030",
+      "sortYear": 1862,
+      "themes": [
+        "acoustics",
+        "pleasure",
+        "blending"
+      ],
+      "evidence": [
+        {
+          "theme": "acoustics",
+          "phrase": "The nerves of hearing feel these rapid beats"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "rough and unpleasant"
+        },
+        {
+          "theme": "blending",
+          "phrase": "two tones cannot blend"
+        }
+      ],
+      "notes": "The Treatise field is blank in the supplied spreadsheet; the citation names On the Sensations of Tone.",
+      "status": "Proposed"
+    },
+    {
+      "row": 28,
+      "author": "Hugo Riemann",
+      "quote": "\"Dissonance [is] interference with the uniform conception (consonance) of the tones belonging to one clang (ie a major or minor triad), by one or more tones which are representative of another clang. Musically speaking, there are not really dissonant intervals, but only dissonant notes. Which note is dissonant in an interval physically (acoustically) dissonant, depends on the clang to which that interval has to be referred.\"",
+      "date": "1908",
+      "work": "Dictionary of Music",
+      "citation": "Hugo Riemann, Dictionary of Music, translated by J.S. Shedlock (New York: Da Capo, 1970), pp. 192–193.",
+      "id": "DEF-027",
+      "sortYear": 1908,
+      "themes": [
+        "perception",
+        "rules"
+      ],
+      "evidence": [
+        {
+          "theme": "perception",
+          "phrase": "uniform conception"
+        },
+        {
+          "theme": "rules",
+          "phrase": "depends on the clang"
+        }
+      ],
+      "notes": "Distinguishes physical dissonance from the contextual identification of a dissonant note.",
+      "status": "Proposed"
+    },
+    {
+      "row": 4,
+      "author": "Arnold Schoenberg",
+      "quote": "\"'The emancipation of the dissonance.' That is to say, it came to be placed on equal footing with the sounds regarded as consonances (in my Harmonielehre the explanation of this lies in the insight that consonance and dissonance differ not as opposites do, but only in point of degree...consonances are the sounds closer to the fundamental, dissonances those farther away...their comprehensibility is graduated accordingly, since the nearer ones are easier to comprehend than those farther off).\" ",
+      "date": "1926",
+      "work": "Style and Idea",
+      "citation": "Arnold Schoenberg, Style and Idea, edited by Leonard Stein (New York: St. Martin's Press, 1975), pp. 260–61.",
+      "id": "DEF-003",
+      "sortYear": 1926,
+      "themes": [
+        "perception",
+        "change"
+      ],
+      "evidence": [
+        {
+          "theme": "perception",
+          "phrase": "their comprehensibility is graduated accordingly"
+        },
+        {
+          "theme": "change",
+          "phrase": "placed on equal footing"
+        }
+      ],
+      "notes": "Presents emancipation through a graded account of comprehension and distance from the fundamental.",
+      "status": "Proposed"
+    },
+    {
+      "row": 3,
+      "author": "Arnold Schoenberg",
+      "quote": "\"Dissonances, even the simplest, are more difficult to comprehend than consonances. And therefore the battle about them goes on throughout the length of music history…The criterion for the acceptance or rejection of dissonances is not that of their beauty, but rather only their perceptability.\"",
+      "date": "1934",
+      "work": "Style and Idea",
+      "citation": "Arnold Schoenberg, Style and Idea, edited by Leonard Stein (New York: St. Martin's Press, 1975), pp. 282–83.",
+      "id": "DEF-002",
+      "sortYear": 1934,
+      "themes": [
+        "perception",
+        "change",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "perception",
+          "phrase": "more difficult to comprehend"
+        },
+        {
+          "theme": "change",
+          "phrase": "acceptance or rejection of dissonances"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "not that of their beauty"
+        }
+      ],
+      "notes": "Rejects beauty as the criterion for accepting or rejecting dissonances; the pleasure tag records an aesthetic criterion under challenge.",
+      "status": "Proposed"
+    },
+    {
+      "row": 2,
+      "author": "Paul Hindemith",
+      "quote": "\"Between the octave as the most perfect and the major seventh as the least perfect intervals, there is a series of interval-pairs which decrease in euphony in proportion as their distance from the octave and their proximity to the major seventh increases. The tritone belongs neither to the realm of euphony nor to that of cacophony...\"",
+      "date": "1937",
+      "work": "Craft of Musical Composition",
+      "citation": "Paul Hindemith, Craft of Musical Composition, Vol. I, trasnlated by Arthur Mendel (New York: Schott Music, 1937), p. 85.",
+      "id": "DEF-001",
+      "sortYear": 1937,
+      "themes": [
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "pleasure",
+          "phrase": "decrease in euphony"
+        }
+      ],
+      "notes": "",
+      "status": "Proposed"
+    },
+    {
+      "row": 5,
+      "author": "Igor Stravinsky",
+      "quote": "\"Consonance, says the dictionary, is the combination of several tones into an harmonic unit. Dissonance results from the deranging of this harmony by the addition of tones foreign to it. One must admit that all this is not clear. Ever since it appeared in our vocabulary, the word dissonance has carried with it a certain odor of sinfulness...Let us light our lantern: in textbook language, dissonance is an element of transition, a complex interval of tones which is not complete in itself and which must be resolved to the ear's satisfaction into a perfect consonance...But nothing forces us to be looking constantly for satisfaction that resides only in repose. And for over a century music has provided repeated examples of a style in which dissonance has emancipated itself.\"",
+      "date": "1942",
+      "work": "Poetics of Music",
+      "citation": "Igor Stravinsky, Poetics of Music, translated by Arthur Knodel and Ingolf Dahl (Cambridge, Massachussetts: Harvard University Press, 1942), p. 34.",
+      "id": "DEF-004",
+      "sortYear": 1942,
+      "themes": [
+        "morality",
+        "rules",
+        "change",
+        "pleasure"
+      ],
+      "evidence": [
+        {
+          "theme": "morality",
+          "phrase": "odor of sinfulness"
+        },
+        {
+          "theme": "rules",
+          "phrase": "must be resolved"
+        },
+        {
+          "theme": "change",
+          "phrase": "dissonance has emancipated itself"
+        },
+        {
+          "theme": "pleasure",
+          "phrase": "satisfaction that resides only in repose"
+        }
+      ],
+      "notes": "Challenges the association with sinfulness and the requirement for resolution. The morality tag identifies the association under discussion, not its endorsement.",
+      "status": "Proposed"
+    }
+  ]
+}

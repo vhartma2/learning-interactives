@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Read and compare historical definitions of consonance and dissonance through themes."><title>Defining Consonance &amp; Dissonance</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body>
+<a class="skip" href="#definitions">Skip to definitions</a>
+<header class="topbar"><a href="./" class="wordmark">CONSONANCE / DISSONANCE</a><span class="edition">Definitions through time</span></header>
+<main>
+ <nav class="page-nav" aria-label="Explore the collection"><a href="./" aria-current="page">Themes &amp; definitions</a><a href="../ud-interval-classifications/">Interval classifications</a></nav>
+ <section class="intro" aria-labelledby="title"><div class="eyebrow">A COMPANION TO INTERVALS THROUGH HISTORY <span>WORKING PROTOTYPE</span></div><h1 id="title">Defining consonance &amp; <em>dissonance</em></h1><div class="intro-bottom"><p>Explore themes across time, then select a theme or a numbered cell to read the relevant definitions.</p><div class="collection"><strong>33</strong><span>selected excerpts<br>1st–20th centuries</span></div></div></section>
+ <section class="organizer" aria-labelledby="organizer-title">
+  <div class="organizer-heading"><div><h2 id="organizer-title">Themes across time</h2><p>Each column represents a century. Numbers show excerpts in this collection.</p></div><button id="overview-reset" class="reset-button">Reset view</button></div>
+  <div class="tools"><div class="date-filter"><label for="period">Select time period</label><select id="period"><option value="all">All dates</option><option value="early">1st–10th centuries</option><option value="medieval">11th–15th centuries</option><option value="earlymodern">16th–17th centuries</option><option value="eighteenth">18th century</option><option value="modern">19th–20th centuries</option></select></div><div class="author-filter"><label for="author">Select author</label><select id="author"><option value="">All authors</option></select></div><div class="search"><label for="search">Search definitions</label><input id="search" type="search" placeholder="Author, phrase, or work…"></div></div>
+  <div class="matrix-scroll" tabindex="0" role="region" aria-label="Themes by century. Scroll horizontally on smaller screens."><table id="theme-matrix"><caption class="sr-only">Provisional themes in selected historical excerpts, grouped by century. Select a theme to follow it through time, a century to read that century, or a numbered cell to read their intersection.</caption></table></div>
+  <div class="matrix-key"><span><b class="key-cell">2</b> Select a count to read definitions</span><span><b class="key-empty">—</b> No tagged excerpts in this selection</span><span>Blank centuries remain visible to preserve the time scale.</span></div>
+  <p class="matrix-note">Themes and assignments are provisional. This incomplete collection shows recurring ideas in selected excerpts, not their historical prevalence.</p>
+ </section>
+ <section class="explorer" id="reading-area" aria-label="Explore historical definitions">
+  <aside class="filters" aria-labelledby="filters-title">
+   <div class="filter-title"><h2 id="filters-title">Refine by theme</h2><button id="reset" class="text-button">Reset</button></div>
+   <p class="hint">Select one or more themes.</p>
+   <div id="theme-filters" class="theme-filters"></div>
+   <fieldset class="match"><legend>When selecting multiple themes</legend><label><input type="radio" name="match" value="any" checked> Match any</label><label><input type="radio" name="match" value="all"> Match all</label></fieldset>
+   <details class="guide"><summary>About these themes</summary><p>Tags identify ideas in an excerpt. A writer may endorse, qualify, or challenge an idea. Open “Themes &amp; interpretation” below a definition to see supporting phrases and notes.</p><p>These initial themes and assignments are provisional and await faculty review.</p></details>
+  </aside>
+  <div class="reading">
+   <div class="reading-heading"><h2 id="reading-title" tabindex="-1">Read the definitions</h2><a href="#organizer-title">Back to organizer ↑</a></div>
+   <div id="century-selection" class="century-selection"></div>
+   <div id="selected-themes" class="selected-themes"></div>
+   <div class="results-bar"><p id="result-count" role="status" aria-live="polite"></p><span>EARLIEST TO LATEST</span></div>
+   <div id="definitions" tabindex="-1"><p>Loading definitions…</p></div>
+   <noscript><p>This prototype needs JavaScript to display and filter the collection. The accompanying spreadsheet contains all definitions.</p></noscript>
+  </div>
+ </section>
+ <section class="notes" aria-label="About the collection"><details><summary>About this collection</summary><p>This working collection contains 33 selected excerpts supplied in <cite>Definition of Consonance and Dissonance.xlsx</cite>. It includes definitions of consonance, definitions of dissonance, and broader statements about their relationship and use. Selection is incomplete; the recurrence of a theme here does not establish its historical prevalence.</p><p>Quotations, attributions, dates, and citations retain the supplied wording, including transcription issues. They have not been independently verified. Approximate dates and century labels remain as supplied. Entries with the same century label have no implied precise order.</p></details><details><summary>Theme guide</summary><div id="full-guide"></div></details><details><summary>Working with the spreadsheet</summary><p>Faculty can revise themes, supporting phrases, and interpretive notes in the accompanying review workbook. Multiple tags are separated by semicolons. Its Theme guide sheet defines each category and provides space for feedback and additions.</p><p>This page is a snapshot of the proposed assignments. Spreadsheet changes are incorporated in subsequent page updates.</p><a href="Consonance_Dissonance_Theme_Review.xlsx" download>Download the theme review workbook</a></details></section>
+</main>
+<footer><span>DEFINING CONSONANCE &amp; DISSONANCE</span><a href="#title">Back to top ↑</a></footer>
+</body></html>
